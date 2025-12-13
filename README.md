@@ -29,7 +29,7 @@ Logout
 │── login.php       # Halaman login
 │── logout.php      # Halaman logout
 │── register.php    # Halaman registrasi
-│── config.php      # Koneksi database (jika ada)
+│── config.php      # Koneksi database 
 │── README.md
 
 ---Cara Install / Menjalankan---
